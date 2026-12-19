@@ -38,6 +38,8 @@ img{max-width:100%}
 .avatar{width:175px;aspect-ratio:1/1;border-radius:50%;background:var(--soft);border:1px solid var(--line);padding:5px;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:13px;object-fit:cover}
 .author-name{margin:16px 0 4px;font-size:20px;font-weight:700;color:#2b2e30;line-height:1.3}
 .author-bio{margin:0 0 14px;color:var(--muted);font-size:14.5px}
+.author-bio:has(+ .author-tagline){margin-bottom:4px}
+.author-tagline{margin:0 0 14px;color:var(--link);font-size:14.5px;font-weight:600}
 .author-links{list-style:none;margin:0;padding:14px 0 0;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:7px;font-size:14.5px}
 .author-links li{display:flex;align-items:center;gap:10px;min-width:0}
 .author-links a{color:var(--text);overflow-wrap:anywhere}
@@ -103,6 +105,7 @@ p{margin:0 0 12px}
     <img class="avatar" src="images/portrait.jpg" alt="Qiufeng Li">
     <h2 class="author-name">Qiufeng Li</h2>
     <p class="author-bio">PhD Candidate, The George Washington University</p>
+    <p class="author-tagline">AI for Chip Design</p>
     <ul class="author-links">
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>Washington, DC</li>
       <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg><a href="mailto:qiufeng.li@gwu.edu">qiufeng.li@gwu.edu</a></li>
