@@ -150,7 +150,7 @@ p{margin:0 0 12px}
           <p class="paper-title">OpenLayout: An Open and Agentic-Driven Platform for Holistic VLSI Physical Design and Benchmarking</p>
           <p><strong>Qiufeng Li</strong>, Sizhe Tang, Quan Cheng, Zirui Wang, Wantong Li, Tian Lan, Weidong Cao</p>
           <p class="paper-desc">AI agents take a netlist from floorplan to a routed, timing-clean layout on OpenROAD with no human in the loop: they run every stage, read reports and layout images, diagnose failures and iterate until the design goal is met.</p>
-          <p><a href="https://arxiv.org/abs/2611.18517">Paper</a> · <a href="https://github.com/fenggev56/OpenLayout">Code</a> <span class="stars">★ 29</span></p>
+          <p><a href="https://arxiv.org/abs/2611.18517">Paper</a> · <a href="https://github.com/fenggev56/OpenLayout">Code</a> <span class="stars" data-repo="fenggev56/OpenLayout">★ 31</span></p>
           <span class="tag tag-a">LLM Agents</span><span class="tag tag-b">Physical Design</span><span class="tag tag-d">Open-Source EDA</span>
         </div>
       </div>
@@ -161,7 +161,7 @@ p{margin:0 0 12px}
           <p class="paper-title">PDAgent-Bench: Characterizing, Grounding, and Architecting LLM/VLM Agents for VLSI Physical Design</p>
           <p><strong>Qiufeng Li</strong>, Rongqian Chen, Quan Cheng, Chengxuan Wang, Sizhe Tang, Chia-Tung Ho, David Z. Pan, Tian Lan, Weidong Cao</p>
           <p class="paper-desc">343 tasks in eight categories, from foundational knowledge and root-cause analysis to exact place-and-route, formal-verification and ECO scripts, plus an analog layout suite of 22 taped-out SKY130 circuits compared against hand-drawn layouts.</p>
-          <p><a href="https://arxiv.org/abs/2606.17253">Paper</a> · <a href="https://fenggev56.github.io/PDAGENT-BENCH/">Leaderboard</a> · <a href="https://github.com/fenggev56/PDAGENT-BENCH">Code</a> · <a href="https://huggingface.co/datasets/fenggev566/PDAgent-Bench_open">Dataset</a> <span class="stars">★ 8</span></p>
+          <p><a href="https://arxiv.org/abs/2606.17253">Paper</a> · <a href="https://fenggev56.github.io/PDAGENT-BENCH/">Leaderboard</a> · <a href="https://github.com/fenggev56/PDAGENT-BENCH">Code</a> · <a href="https://huggingface.co/datasets/fenggev566/PDAgent-Bench_open">Dataset</a> <span class="stars" data-repo="fenggev56/PDAGENT-BENCH">★ 8</span></p>
           <span class="tag tag-c">Benchmark</span><span class="tag tag-a">LLM/VLM Agents</span><span class="tag tag-b">Physical Design</span>
         </div>
       </div>
@@ -173,7 +173,7 @@ p{margin:0 0 12px}
           <p><strong>Qiufeng Li</strong>, Chengxuan Wang, Rongqian Chen, Quan Cheng, Yihui Ren, Chia-Tung Ho, David Z. Pan, Tian Lan, Weidong Cao</p>
           <p class="paper-desc">LLM agents decide where a design's macros go; each candidate is taken through a fixed detail-place, CTS and routing flow, and its routed PPA drives the next refinement. Comes with a 16-task end-to-end macro placement benchmark.</p>
           <p class="press">📰 Featured by <a href="https://theprimary.com/ai-tech/2026-11-10/placereasoner-chip-floorplans"><strong>Primary News</strong></a> in a dedicated interview.</p>
-          <p><a href="https://arxiv.org/abs/2609.21263">Paper</a> · <a href="https://github.com/fenggev56/PlaceReasoner-Beta">Code</a> · <a href="https://theprimary.com/ai-tech/2026-11-10/placereasoner-chip-floorplans">Interview</a> <span class="stars">★ 5</span></p>
+          <p><a href="https://arxiv.org/abs/2609.21263">Paper</a> · <a href="https://github.com/fenggev56/PlaceReasoner-Beta">Code</a> · <a href="https://theprimary.com/ai-tech/2026-11-10/placereasoner-chip-floorplans">Interview</a> <span class="stars" data-repo="fenggev56/PlaceReasoner-Beta">★ 5</span></p>
           <span class="tag tag-a">LLM Reasoning</span><span class="tag tag-b">Macro Placement</span><span class="tag tag-c">Benchmark</span>
         </div>
       </div>
@@ -219,6 +219,16 @@ p{margin:0 0 12px}
 
   </main>
 </div>
+
+<!-- Live GitHub star counts. If GitHub can't be reached, the numbers written in the page stay. -->
+<script>
+document.querySelectorAll('.stars[data-repo]').forEach(function (el) {
+  fetch('https://api.github.com/repos/' + el.dataset.repo)
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (d) { if (d && typeof d.stargazers_count === 'number') el.textContent = '★ ' + d.stargazers_count; })
+    .catch(function () {});
+});
+</script>
 
 </body>
 </html>
